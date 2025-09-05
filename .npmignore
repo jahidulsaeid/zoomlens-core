@@ -1,0 +1,65 @@
+# Source files (only ship built dist)
+/src
+/docs
+*.md
+!README.md
+
+# Development files
+.eslintrc.js
+.prettierrc
+jest.config.js
+rollup.config.js
+tsconfig.json
+demo.html
+
+# Build tools
+/node_modules
+.pnpm-debug.log*
+.yarn-integrity
+.yarn-error.log
+npm-debug.log*
+pnpm-debug.log*
+
+# IDEs and editors
+/.vscode
+/.idea
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environment variables
+.env*
+
+# Testing
+/coverage
+/.nyc_output
+**/*.test.ts
+**/*.test.tsx
+**/*.spec.ts
+**/*.spec.tsx
+setupTests.ts
+
+# Temporary files
+*.tmp
+*.temp
+/tmp
+
+# Logs
+*.log
+
+# Development tools
+.cache
+*.tsbuildinfo
+
+# Git
+.git
+.gitignore
